@@ -107,6 +107,7 @@ ing_allowed:
   - training
   - onboarding
   - recording
+  - forwarding         # SSH agent forwarding
   - building
   - warning
   - setting

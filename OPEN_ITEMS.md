@@ -22,7 +22,8 @@ This file lists the information that the guides do not have yet. When the inform
 |---|---|---|
 | 7 | Office location, building access, keys, first-day logistics | `essen.md` |
 | 8 | UME HR contact person for the department (Dez. 01.1) and who signs UME leave and travel applications | `essen.md`, `reference/employers.md` |
-| 9 | Compute and storage in Essen (IKIM cluster access, status of the DGX B300) | `essen.md` |
+| 9 | Compute and storage in Essen (status of the DGX B300, shared storage for datasets). Kubeflow notebooks are in `reference/ikim-gpus.md` | `essen.md` |
+| 9a | Kubeflow: dashboard login method, who gives access, network or VPN rules, GPU models behind the MIG options, ticket system | `reference/ikim-gpus.md` |
 | 10 | Which IKIM tools the group uses (Mattermost, Asana, KITE, gitlab.uk-essen.de) | `reference/essen-it.md` |
 | 11 | DKFZ leave and sickness reporting for the department, link to the DKFZ training portal | `reference/employers.md` |
 | 12 | Bahnportal contact. The PhD guide names Nathalie Waibel and Kostenträger 1030000230, a Slack message of 8 Sep 2026 names Kerstin Gschwender and cost centre WT03 | `reference/dkfz-travel.md` |

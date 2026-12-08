@@ -96,7 +96,11 @@ Obey these rules for remote access to UME data. For more information, refer to [
 
 For UME patient data, you must have an approved ethics application ([Ethikpool Essen](https://www.ethikpool-essen.de/info)) and a clinical partner. The clinical partner is from the department that made the data. When you have the approval, use the [SHIP permission form](https://ship.ume.de/app/permission-request/index) to get SHIP/FHIR access for the project. Contracts and data transfer agreements must have the signature of the UME legal office (Stabsstelle Recht). Speak to Keno about each new project before you start it.
 
-<!-- TODO: compute resources in Essen (IKIM cluster, DGX B300), storage, code hosting. -->
+## Compute
+
+For GPU notebooks on the IKIM Kubeflow cluster, refer to [IKIM GPUs](reference/ikim-gpus.md).
+
+<!-- TODO: other compute resources in Essen (DGX B300), storage, code hosting. -->
 
 ## Meetings
 
