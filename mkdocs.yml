@@ -66,6 +66,7 @@ nav:
       - RadCat: reference/radcat.md
       - RadCat administration: reference/radcat-admin.md
       - TUM compute: reference/tum-compute.md
+      - IKIM GPUs: reference/ikim-gpus.md
   - Forms:
       - forms/index.md
       - Personal information: forms/personal-information.md
